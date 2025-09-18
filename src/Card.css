@@ -1,0 +1,42 @@
+.card {
+  display: flex;
+  background: #fff;
+  margin: 15px 0;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+}
+
+.card-left {
+  width: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  background: #ddd;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 12px;
+  color: red;
+  border: 2px solid #bbb;
+}
+
+.card-right {
+  flex: 1;
+  margin-left: 20px;
+}
+
+.card-right h2 {
+  margin: 0 0 10px;
+}
+
+.card-right p {
+  margin: 4px 0;
+}
