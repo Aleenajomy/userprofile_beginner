@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
-import Card from './Card';
+import Card from './component/Card';
+import Spinner from './component/Spinner';
 import './App.css';
 
 function App() {
@@ -16,7 +17,7 @@ function App() {
   }, []);
 
   if (loading) {
-    return <div className="center-screen">Loading...</div>;
+    return <Spinner />;
   }
 
   return (
